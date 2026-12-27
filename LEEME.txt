@@ -1,0 +1,18 @@
+INVITE.null - Minecraft 1.20.1 Forge (codigo fuente, sin compilar ni probar)
+
+COMPILAR: instala Java 17, descarga el MDK de Forge 1.20.1, cambia su carpeta "src"
+por esta, ejecuta "gradlew build" y copia el .jar de build/libs a "mods".
+
+COMANDOS (tambien sin / en el chat: "alix madera")
+tphere alix            trae a Alix
+/alix sigue | quieta   te sigue o se queda
+/alix madera | piedra | hierro | diamante   recoge bloques cercanos
+/alix ataca            pelea contra monstruos
+/alix inventario       (o clic derecho en ella) dale o saca cosas
+/alix ayuda            te dice el siguiente paso para pasarte el juego
+
+HISTORIA: minuto 8 de un mundo NUEVO -> "I will Invite a friend" -> entra null,
+2 minutos tranquilo, 3 minutos hostil y se va.
+
+OJO: censura la IP local y revisa los nombres de juegos antes de publicar.
+null cambia bloques (/gamerule mobGriefing false lo evita). No uses Pacifico.
